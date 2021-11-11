@@ -3,7 +3,7 @@
 
 ```sh
 $ cd $HOME
-$ . deactivate
+$ . deactivate.env
 $ . ve_tutorial.env
 $ cd tutorial/rct
 $ make clean
