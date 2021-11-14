@@ -4,7 +4,7 @@
   - prepare environment on virtual machine: 
     ```sh
     cd $HOME/tutorial/
-    . 1-ensemble-rct.env
+    .  1-ensemble-rct.env
     cd 1-ensemble-rct
     make clean
     ```
