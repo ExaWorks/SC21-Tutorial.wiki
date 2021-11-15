@@ -21,7 +21,7 @@ You can create to the VM via `ssh developer@<ip-address>` where you find your IP
     Min                       -  3.145.55.127
     Daniel Wang               -  3.144.205.75
     andyc                     -  3.144.116.151
-    Uma  Ganapathy            -  3.138.126.169
+    Uma Ganapathy             -  3.138.126.169
                               -  18.118.126.75
                               -  8.188.140.94
     Hugo                      -  18.188.140.94
