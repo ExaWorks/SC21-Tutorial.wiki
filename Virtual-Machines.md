@@ -20,6 +20,7 @@ You can create to the VM via `ssh developer@<ip-address>` where you find your IP
     Horst Schwichtenberg      -  3.17.154.198
     Min                       -  3.145.55.127
     Daniel Wang               -  3.144.205.75
+    andyc                     -  3.144.116.151
 
 
 ```
