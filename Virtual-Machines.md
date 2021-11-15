@@ -6,7 +6,7 @@ For each tutorial participant, we prepared 1 VM.
 The following IP addresses are assigned to each user:
   - BillHanson
   - Tricia Gharagozloo 
-  - James Gonzalo King (JGK) 
+  - James Gonzalo King
   - Constantinos Evangelinos 
   - Earl Harris 
   - David Nordello 
