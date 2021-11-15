@@ -12,10 +12,10 @@
 ```
 * The tutorial folder has the following content:
     ```sh
-    data                        - Sample molecule data from QM9
-    figures                     - Figures for the notebook
-    chemfunctions.py            - Python functions for computing molecule properties
-    environment.yml             - Conda environment file
-    molecular-design-with-parsl.ipynb        - Tutorial notebook
-    setup.py            - Setup script to install chemfunctions
+    data                                - Sample molecule data from QM9
+    figures                             - Figures for the notebook
+    chemfunctions.py                    - Python functions for chemistry tasks
+    environment.yml                     - Conda environment file
+    molecular-design-with-parsl.ipynb   - Tutorial notebook
+    setup.py                            - Install chemfunctions
     ```
