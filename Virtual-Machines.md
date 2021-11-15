@@ -5,7 +5,6 @@ For each tutorial participant, we prepared 1 VM.
 
 You can create to the VM via `ssh developer@<ip-address>` where you find your IP address in the list below: 
 
-
 ```
     Presenters                -  3.17.154.198
     BillHanson                -  18.118.184.28
@@ -18,7 +17,11 @@ You can create to the VM via `ssh developer@<ip-address>` where you find your IP
     Bala Desinghu             -  3.21.43.227
     Dhruva Kulkarni           -  3.142.195.212
     Fernanda, NextSilicon     -  18.217.183.5
-    Min                       -  3.144.116.151
+    Horst Schwichtenberg      -  3.17.154.198
+    Min                       -  3.145.55.127
+    Daniel Wang               -  3.144.205.75
+
 
 ```
+
 
