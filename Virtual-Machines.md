@@ -15,9 +15,10 @@ You can create to the VM via `ssh developer@<ip-address>` where you find your IP
     Earl Harris               -  13.58.122.0
     David Nordello            -  3.142.245.133
     geralddunn                -  3.145.41.168
-    Bala Desinghu             -  3.21.43.227
-    Dhruva Kulkarni           -  3.142.195.212
+    Bala Desinghu                 -  3.21.43.227
+    Dhruva Kulkarni               -  3.142.195.212
     Fernanda, NextSilicon     -  18.217.183.5
+    Min                                  - 3.144.116.151
 
 ```
 
