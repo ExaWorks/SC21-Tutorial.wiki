@@ -23,7 +23,7 @@ You can create to the VM via `ssh developer@<ip-address>` where you find your IP
     andyc                     -  3.144.116.151
     Uma Ganapathy             -  3.138.126.169
     Fred Johnson              -  18.118.126.75
-                              -  8.188.140.94
+    Dan and Andre?                          -  18.188.140.94
     Hugo                      -  18.188.140.94
 
 ```
