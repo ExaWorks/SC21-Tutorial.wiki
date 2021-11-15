@@ -5,6 +5,8 @@
 ```sh
     cd $HOME/tutorial/
     .  3-molecular-design-parsl-demo.env
+    cd 3-molecular-design-parsl-demo
+    git pull
 ```
 * Alternatively you can configure your own Conda environment (note this will take several minutes): 
 ```sh
